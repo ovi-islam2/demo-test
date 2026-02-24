@@ -1,0 +1,13 @@
+1. git init
+2. git add .
+3. git commit -m "Type anything"
+4. git branch -M main
+5. git remote add origin (copy GitHub link)
+6. git push -u origin main
+
+// if not working then use
+
+7. git checkout -b my-new-branch
+8. git add .
+9. git commit -m "New branch"
+10.git push -u origin my-new-branch
